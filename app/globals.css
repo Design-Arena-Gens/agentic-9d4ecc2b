@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 font-body;
+}
+
+a {
+  @apply text-brand hover:text-brand-dark transition-colors;
+}
+
+.section {
+  @apply py-16 md:py-24;
+}
+
+.section-title {
+  @apply text-3xl md:text-4xl font-display font-semibold mb-6 text-brand-dark;
+}
+
+.section-subtitle {
+  @apply text-lg md:text-xl text-slate-600 max-w-3xl;
+}
